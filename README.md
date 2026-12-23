@@ -33,3 +33,17 @@ git push
 
 - [Git Official Website](https://git-scm.com)
 - [GitHub](https://github.com)
+
+
+## Project Files
+
+| File | Description |
+| --- | --- |
+| index.html | Main web page |
+| README.md | Project documentation |
+
+## Project Tasks
+
+- [x] Create the project
+- [x] Add project documentation
+- [ ] Add a contact page
