@@ -41,9 +41,10 @@ git push
 | --- | --- |
 | index.html | Main web page |
 | README.md | Project documentation |
+| contact.html | Contact page |
 
 ## Project Tasks
 
 - [x] Create the project
 - [x] Add project documentation
-- [ ] Add a contact page
+- [x] Add a contact page
